@@ -5,19 +5,558 @@
 @media(max-width:850px){.app{grid-template-columns:1fr}.side{position:static;height:auto;padding:15px}.brand{padding-bottom:12px}.nav{display:flex;overflow:auto}.nav button{flex:0 0 auto}.blessing{display:none}.content{padding:22px 15px}.stats{grid-template-columns:1fr}.panelHead{align-items:stretch;flex-direction:column}.tools input{width:100%}}@media(max-width:520px){.top h1{font-size:31px}.avatar{display:none}.tools{display:grid}.tools button{min-height:44px}.item{grid-template-columns:42px minmax(0,1fr) 25px}.amount{grid-column:2}.row{grid-template-columns:1fr}.panel{padding:16px}}
 body.welcome-open{overflow:hidden}.ganeshWelcome{position:fixed;inset:0;z-index:1000;min-height:100svh;overflow:auto;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 12%,#a54d48 0,#6e1830 42%,#3d0c1b 100%)}.ganeshWelcome.is-hidden{display:none}.ganeshCard{width:min(1000px,100%);display:grid;grid-template-columns:minmax(280px,.92fr) minmax(320px,1.08fr);overflow:hidden;border:1px solid #e5b966;border-radius:28px;background:#fffaf0;box-shadow:0 32px 90px #16030a99}.ganeshArt{margin:0;min-height:560px;background:#f5d599}.ganeshArt img{display:block;width:100%;height:100%;max-height:88svh;object-fit:cover;object-position:center top}.ganeshWords{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(34px,5vw,68px);text-align:center;background:radial-gradient(circle at 50% 35%,#fffdf6,#fff6e5 72%,#f5e2bd)}.ganeshKicker{margin:0;color:#a66f23;font-size:12px;font-weight:800;letter-spacing:4px}.ganeshWords h1{margin:18px 0 20px;color:var(--wine);font:clamp(28px,4vw,44px)/1.25 Georgia,"Nirmala UI",serif}.ganeshMantra{margin:0;color:#5b2d26;font:clamp(21px,2.4vw,29px)/1.75 "Nirmala UI",Georgia,serif}.ganeshMeaning{max-width:390px;margin:20px 0 28px;color:#8a655c;font:italic 15px/1.65 Georgia,serif}.enterPlanner{min-height:54px;border:1px solid #7a1d35;border-radius:999px;padding:13px 28px;background:linear-gradient(135deg,#7c1c37,#581025);box-shadow:0 10px 24px #6e183036;color:white;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:transform .2s,box-shadow .2s}.enterPlanner:hover{transform:translateY(-2px);box-shadow:0 14px 28px #6e18304d}.enterPlanner:focus-visible{outline:3px solid #e0b45f;outline-offset:4px}@media(max-width:720px){.ganeshWelcome{place-items:start center;padding:12px}.ganeshCard{grid-template-columns:1fr;border-radius:20px}.ganeshArt{height:min(46svh,440px);min-height:300px}.ganeshArt img{max-height:none}.ganeshWords{padding:28px 20px 34px}.ganeshWords h1{margin:12px 0}.ganeshMeaning{margin:14px 0 22px}}@media(max-width:420px){.ganeshArt{height:38svh;min-height:250px}.ganeshMantra{font-size:19px;line-height:1.6}.ganeshKicker{letter-spacing:3px}}
 .traditionalTheme{--tw-red:#8f1d2e;--tw-red-dark:#4a0b18;--tw-saffron:#e49a20;--tw-gold:#d4a54e;--tw-ivory:#fff9eb;--tw-green:#2f6b4f;--tw-ink:#3b201b;--tw-muted:#7b625a;--tw-line:#e5ca94}.traditionalTheme.app{background:#fdf3dc;color:var(--tw-ink)}.traditionalTheme .side{border-right:4px double var(--tw-gold);background:radial-gradient(circle at 18px 18px,#f4d78420 2px,transparent 2.8px) 0 0/36px 36px,linear-gradient(175deg,#951f31,#641023 58%,#3e0915);box-shadow:8px 0 28px #50101c24}.traditionalTheme .brand{margin-bottom:18px;padding-bottom:22px;border-bottom:1px solid #f0cf8750}.traditionalTheme .seal{border:2px solid #efc96d;background:radial-gradient(circle,#ffffff18,#ffffff05);box-shadow:0 0 0 4px #ffffff0a;color:#ffe09a}.traditionalTheme .brand strong{color:#fff7df;letter-spacing:.5px}.traditionalTheme .brand small{color:#efd5c8}.traditionalTheme .nav button{min-height:45px;border:1px solid transparent}.traditionalTheme .nav button.active,.traditionalTheme .nav button:hover{border-color:#f0cc79;background:linear-gradient(100deg,#f2cf78,#fff0bd);box-shadow:0 7px 16px #26040e40;color:#591020}.traditionalTheme .nav button.active b,.traditionalTheme .nav button:hover b{color:#821b2d}.traditionalTheme .blessing{border:3px double #d8aa50;background:#ffffff0a;color:#ffd979}.traditionalTheme .content{position:relative;padding-top:48px;background:radial-gradient(circle at 1px 1px,#8d34270d 1.2px,transparent 1.4px) 0 0/25px 25px,linear-gradient(180deg,#fffaf0,#fdf1d7)}.traditionalTheme .content::before{content:"";position:absolute;inset:10px 0 auto;height:22px;background:radial-gradient(circle,#e39a20 0 6px,transparent 7px) 0 0/30px 18px repeat-x,radial-gradient(circle,#8f1d2e 0 3px,transparent 4px) 15px 10px/30px 18px repeat-x;opacity:.9}.traditionalTheme .top{position:relative;overflow:hidden;padding:24px 28px;border:2px solid #dfbd77;border-radius:16px;background:linear-gradient(135deg,#fffdf6,#fff3d8);box-shadow:0 12px 30px #6d241b12}.traditionalTheme .top::before,.traditionalTheme .top::after{content:"❈";position:absolute;color:#c9902720;font-size:86px;line-height:1;pointer-events:none}.traditionalTheme .top::before{right:72px;top:-25px}.traditionalTheme .top::after{right:-18px;bottom:-28px}.traditionalTheme .top> *{position:relative;z-index:1}.traditionalTheme .eyebrow{color:#9a5e13}.traditionalTheme .top h1,.traditionalTheme .panelHead h2,.traditionalTheme .modal h2{color:var(--tw-red);font-family:Georgia,"Nirmala UI",serif}.traditionalTheme .top h1 i{color:var(--tw-gold)}.traditionalTheme .top span{color:var(--tw-muted)}.traditionalTheme .avatar{border:2px solid var(--tw-gold);background:#fff8df;box-shadow:0 0 0 4px #d4a54e20;color:var(--tw-red)}.traditionalTheme .stat,.traditionalTheme .panel,.traditionalTheme .item,.traditionalTheme .modal{border-color:var(--tw-line);background:linear-gradient(180deg,#fffefa,#fff8e9);box-shadow:0 10px 28px #5a19200f,inset 0 0 0 3px #ffffffa6}.traditionalTheme .stat{position:relative;border-top:4px solid var(--tw-red)}.traditionalTheme .stat:nth-child(2){border-top-color:var(--tw-green)}.traditionalTheme .stat:nth-child(3){border-top-color:var(--tw-saffron)}.traditionalTheme .stat strong{color:var(--tw-red)}.traditionalTheme .bar{background:#eadcc4}.traditionalTheme .bar i{background:linear-gradient(90deg,var(--tw-red),var(--tw-gold),var(--tw-green))}.traditionalTheme .panel{border:3px double var(--tw-gold)}.traditionalTheme .panelHead{border-bottom-color:#e6ca94}.traditionalTheme .tools input,.traditionalTheme .modal input,.traditionalTheme .modal textarea,.traditionalTheme .modal select{border-color:#dfc899;background:#fffdf4}.traditionalTheme .tools button,.traditionalTheme .save{border:1px solid #d9af5c;background:linear-gradient(135deg,#931f33,#59101f);box-shadow:0 7px 16px #6515262e}.traditionalTheme .tools button:hover,.traditionalTheme .save:hover{background:linear-gradient(135deg,#a92a3e,#6c1425)}.traditionalTheme .item{border-left:4px solid var(--tw-saffron)}.traditionalTheme .item:nth-child(even){border-left-color:var(--tw-green)}.traditionalTheme .itemIcon{border:1px solid #dec087;background:#f7e8c8;color:var(--tw-red)}.traditionalTheme .status{border:1px solid #bfd0af;background:#edf4e8;color:#3d6337}.traditionalTheme .delete{color:#a87870}.traditionalTheme .delete:hover{color:var(--tw-red)}.traditionalTheme .note{color:#8a7066}.traditionalTheme.modalWrap{background:#330914c4}.traditionalTheme .modal{max-height:calc(100svh - 36px);overflow:auto;border:3px double var(--tw-gold)}.traditionalTheme .close{color:var(--tw-red)}@media(max-width:850px){.traditionalTheme.app .side{border-right:0;border-bottom:4px double var(--tw-gold)}.traditionalTheme .content{padding-top:43px}.traditionalTheme .top{padding:22px 20px}}@media(max-width:520px){.traditionalTheme .content{padding-top:38px}.traditionalTheme .top{padding:20px 17px}.traditionalTheme .top::before,.traditionalTheme .top::after{font-size:62px}.traditionalTheme .panel{border-radius:12px}.traditionalTheme .item{align-items:start}}
+.traditionalTheme [hidden]{display:none!important}.traditionalTheme .top{align-items:center;gap:24px}.coupleInfo{min-width:0}.clientMeta{display:block;margin-top:7px;color:#8a5a38!important;font-size:12px;font-weight:700}.weddingManager{display:grid;gap:8px;min-width:min(390px,42vw);padding:14px;border:1px solid #dfbd77;border-radius:13px;background:#fffaf0cc}.managerLabel{display:flex;align-items:center;justify-content:space-between;gap:14px}.managerLabel label{color:#8f1d2e;font-size:10px;font-weight:900;letter-spacing:1.7px}.weddingCount{color:#7b625a!important;font-size:11px}.weddingSelect{width:100%;min-height:43px;border:1px solid #d8bc83;border-radius:9px;padding:9px 11px;background:#fffdf6;color:#4f251d;font-weight:700}.weddingActions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.weddingAction{min-height:42px;border-radius:9px;padding:8px 12px;font-weight:800;cursor:pointer}.weddingAction.primary{border:1px solid #d9af5c;background:linear-gradient(135deg,#931f33,#59101f);color:white}.weddingAction.secondary{border:1px solid #c99d49;background:#fff6dd;color:#7b1a2c}.traditionalTheme .item{grid-template-columns:46px minmax(0,1fr) auto auto}.itemActions{display:flex;align-items:center;gap:7px}.itemAction{min-height:36px;border-radius:8px;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer}.itemEdit{border:1px solid #cda354;background:#fff4d7;color:#731629}.itemDelete{border:1px solid #deb8ae;background:#fff8f4;color:#9a372d}.itemAction:hover{transform:translateY(-1px)}.modalActions{display:flex;align-items:center;gap:10px}.modalActions .save{flex:1}.danger{min-height:46px;border:1px solid #c78e84;border-radius:9px;padding:10px 15px;background:#fff8f4;color:#9a2f27;font-weight:800;cursor:pointer}.weddingEditor textarea{min-height:78px}.toast{position:fixed;left:50%;bottom:24px;z-index:1200;transform:translateX(-50%);max-width:min(440px,90vw);border:1px solid #d5aa58;border-radius:999px;padding:11px 18px;background:#4b0d18;color:#fff7df;box-shadow:0 12px 30px #24040b55;font-size:13px;font-weight:700;text-align:center}.toast:empty{display:none}@media(max-width:850px){.traditionalTheme .top{align-items:stretch;flex-direction:column}.weddingManager{width:100%;min-width:0}.traditionalTheme .item{grid-template-columns:44px minmax(0,1fr) auto}.itemActions{grid-column:2/-1}}@media(max-width:520px){.weddingActions{grid-template-columns:1fr}.traditionalTheme .item{grid-template-columns:42px minmax(0,1fr)}.traditionalTheme .item .amount{grid-column:2}.itemActions{grid-column:2;flex-wrap:wrap}.itemAction{min-height:42px}.modalActions{display:grid}.danger{order:2}}
+.coupleInfo h1 span{display:inline;color:inherit;margin:0}.clientMeta,.weddingNotesMeta{display:block;margin-top:7px;color:#8a5a38!important;font-size:12px;font-weight:700}.managerLabel label,.weddingCount,.traditionalTheme .status{font-size:12px}.weddingAction,.itemAction,.traditionalTheme .close{min-width:44px;min-height:44px}.weddingSelect:focus-visible,.weddingAction:focus-visible,.itemAction:focus-visible,.traditionalTheme .close:focus-visible,.danger:focus-visible{outline:3px solid #d4a54e;outline-offset:3px}body.modal-open{overflow:hidden}@media(max-width:1050px){.traditionalTheme .top{align-items:stretch;flex-direction:column}.weddingManager{width:100%;min-width:0}}
 </style></head><body class="welcome-open">
 <section class="ganeshWelcome" id="ganeshWelcome" role="dialog" aria-modal="true" aria-labelledby="ganeshTitle" aria-describedby="ganeshMantra"><div class="ganeshCard"><figure class="ganeshArt"><img src="ganesh-ji.jpg" alt="Traditional devotional illustration of Lord Ganesha blessing the wedding"></figure><div class="ganeshWords"><p class="ganeshKicker">शुभारंभ</p><h1 id="ganeshTitle">॥ श्री गणेशाय नमः ॥</h1><p class="ganeshMantra" id="ganeshMantra">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p><p class="ganeshMeaning">May every wedding celebration begin with blessings, joy and freedom from obstacles.</p><button class="enterPlanner" id="enterPlanner" type="button">शुभारंभ करें · Enter Wedding Planner</button></div></div></section>
-<div class="app traditionalTheme" id="plannerApp"><aside class="side"><div class="brand"><span class="seal">श्री</span><div><strong>Vivah</strong><small>Wedding Planner</small></div></div><nav class="nav" id="nav"></nav><div class="blessing">शुभ विवाह<span>Plan every beautiful moment.</span></div></aside>
-<main class="content"><header class="top"><div><p class="eyebrow">शुभ विवाह • YOUR WEDDING PLAN</p><h1>Aarav <i>&amp;</i> Ananya</h1><span>20 November 2026 • Your complete wedding plan</span></div><button class="avatar" aria-label="Profile">AA</button></header><section class="stats"><article class="stat"><small>Wedding budget</small><strong id="budget">₹0</strong><span>Across all bookings</span></article><article class="stat"><small>Guest count</small><strong id="guests">0</strong><span>Invited family members</span></article><article class="stat"><small>Planning progress</small><strong>18 / 32</strong><div class="bar"><i></i></div></article></section>
-<section class="panel"><div class="panelHead"><div><p class="eyebrow" id="hint"></p><h2 id="heading"></h2></div><div class="tools"><input id="search" aria-label="Search" placeholder="Search..."><button id="add">+ Add new</button></div></div><div class="cards" id="cards"></div></section><p class="note">Your entries are saved privately on this device.</p></main></div>
-<div class="modalWrap traditionalTheme" id="modal"><form class="modal" id="form"><button class="close" type="button" id="close">×</button><p class="eyebrow" id="modalLabel">NEW DETAIL</p><h2 id="modalHeading">Add wedding detail</h2><label><span id="titleLabel">Name</span><input id="title" required placeholder="Enter name"></label><label><span id="detailLabel">Details</span><textarea id="detail" placeholder="Date, place, guests or notes"></textarea></label><div class="row" id="formMeta"><label id="amountField">Amount (₹)<input id="amount" type="number" min="0" placeholder="0"></label><label>Status<select id="status"><option>Pending</option><option>Confirmed</option><option>Booked</option><option>Paid</option><option>Received</option><option>Accepted</option></select></label></div><button class="save" id="saveButton" type="submit">Save detail</button></form></div>
+<div class="app traditionalTheme" id="plannerApp">
+  <aside class="side">
+    <div class="brand"><span class="seal">श्री</span><div><strong>Vivah</strong><small>Wedding Planner</small></div></div>
+    <nav class="nav" id="nav" aria-label="Wedding planning sections"></nav>
+    <div class="blessing">शुभ विवाह<span>Plan every beautiful moment.</span></div>
+  </aside>
+  <main class="content">
+    <header class="top">
+      <div class="coupleInfo">
+        <p class="eyebrow">शुभ विवाह • MULTI-WEDDING PLANNER</p>
+        <h1><span id="partner1Name">Aarav</span> <i>&amp;</i> <span id="partner2Name">Ananya</span></h1>
+        <span id="weddingMeta">20 November 2026 • Shyam Palace</span>
+        <span class="clientMeta" id="clientMeta" hidden></span>
+        <span class="weddingNotesMeta" id="weddingNotesMeta" hidden></span>
+      </div>
+      <div class="weddingManager">
+        <div class="managerLabel"><label for="weddingSelect">ACTIVE WEDDING</label><span id="weddingCount"></span></div>
+        <select class="weddingSelect" id="weddingSelect"></select>
+        <div class="weddingActions">
+          <button class="weddingAction secondary" id="editWedding" type="button">Edit Wedding</button>
+          <button class="weddingAction primary" id="newWedding" type="button">+ New Wedding</button>
+        </div>
+      </div>
+    </header>
+    <section class="stats">
+      <article class="stat"><small>Wedding budget</small><strong id="budget">₹0</strong><span>Across all bookings</span></article>
+      <article class="stat"><small>Guest count</small><strong id="guests">0</strong><span>Invited family members</span></article>
+      <article class="stat"><small>Planning progress</small><strong id="progressCount">0 / 0</strong><div class="bar" id="progressTrack" role="progressbar" aria-label="Planning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progressBar"></i></div></article>
+    </section>
+    <section class="panel">
+      <div class="panelHead"><div><p class="eyebrow" id="hint"></p><h2 id="heading"></h2></div><div class="tools"><input id="search" aria-label="Search" placeholder="Search..."><button id="add" type="button">+ Add new</button></div></div>
+      <div class="cards" id="cards"></div>
+    </section>
+    <p class="note">Multiple wedding profiles are saved only in this browser. Online accounts and cross-device sync are not enabled.</p>
+  </main>
+</div>
+
+<div class="modalWrap traditionalTheme" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+  <form class="modal" id="form">
+    <button class="close" type="button" id="close" aria-label="Close item editor">×</button>
+    <p class="eyebrow" id="modalLabel">NEW DETAIL</p>
+    <h2 id="modalHeading">Add wedding detail</h2>
+    <label><span id="titleLabel">Name</span><input id="title" required placeholder="Enter name"></label>
+    <label><span id="detailLabel">Details</span><textarea id="detail" placeholder="Date, place, guests or notes"></textarea></label>
+    <div class="row" id="formMeta">
+      <label id="amountField">Amount (₹)<input id="amount" type="number" min="0" placeholder="0"></label>
+      <label>Status<select id="status"><option>Pending</option><option>Confirmed</option><option>Booked</option><option>Part paid</option><option>Advance paid</option><option>Paid</option><option>Received</option><option>Accepted</option></select></label>
+    </div>
+    <button class="save" id="saveButton" type="submit">Save detail</button>
+  </form>
+</div>
+
+<div class="modalWrap traditionalTheme" id="weddingModal" role="dialog" aria-modal="true" aria-labelledby="weddingModalHeading">
+  <form class="modal weddingEditor" id="weddingForm">
+    <button class="close" type="button" id="weddingClose" aria-label="Close wedding editor">×</button>
+    <p class="eyebrow" id="weddingModalLabel">NEW WEDDING PROFILE</p>
+    <h2 id="weddingModalHeading">Add Wedding</h2>
+    <div class="row">
+      <label>Partner 1 name<input id="weddingPartner1" required placeholder="Example: Aarav"></label>
+      <label>Partner 2 name<input id="weddingPartner2" required placeholder="Example: Ananya"></label>
+    </div>
+    <div class="row">
+      <label>Wedding date<input id="weddingDate" type="date"></label>
+      <label>Venue / city<input id="weddingVenue" placeholder="Wedding venue or city"></label>
+    </div>
+    <label>Client / user name<input id="weddingClient" placeholder="Family, client or planner name"></label>
+    <label>Wedding notes<textarea id="weddingNotes" placeholder="Important notes for this wedding"></textarea></label>
+    <div class="modalActions">
+      <button class="danger" id="deleteWedding" type="button" hidden>Delete Wedding</button>
+      <button class="save" id="saveWedding" type="submit">Create Wedding</button>
+    </div>
+  </form>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const sections={programs:{label:'Programmes',icon:'✦',hint:'Ceremonies and schedule'},guests:{label:'Guest List',icon:'♙',hint:'Invitations and RSVP'},catering:{label:'Catering',icon:'♨',hint:'Menu, plates and vendor'},tent:{label:'Tent & Decor',icon:'⌂',hint:'Tent, lighting and decoration'},gifts:{label:'Gifting',icon:'♢',hint:'Gifts received and given'},budget:{label:'Budget',icon:'₹',hint:'Costs and payments'}};
-const ui={addButton:document.getElementById('add'),modalWrap:document.getElementById('modal'),closeButton:document.getElementById('close'),modalHeading:document.getElementById('modalHeading'),titleLabel:document.getElementById('titleLabel'),detailLabel:document.getElementById('detailLabel'),formMeta:document.getElementById('formMeta'),amountField:document.getElementById('amountField'),saveButton:document.getElementById('saveButton')};
-const seed=[['programs','Mehndi & Sangeet','18 Nov • 6:00 PM • Home lawn',0,'Confirmed'],['programs','Wedding Ceremony','20 Nov • 7:30 PM • Shyam Palace',0,'Confirmed'],['guests','Sharma Family','5 guests • Bride side',0,'Accepted'],['guests','Gupta Family','4 guests • Groom side',0,'Pending'],['catering','Royal Caterers','450 plates • Pure vegetarian',315000,'Advance paid'],['tent','Shree Tent House','Main tent, stage, lights & seating',180000,'Booked'],['gifts','Silver dinner set','From Sharma family',12000,'Received'],['budget','Venue booking','Shyam Palace • Balance ₹1,00,000',250000,'Part paid']].map((x,i)=>({id:String(i+1),section:x[0],title:x[1],detail:x[2],amount:x[3],status:x[4]}));
-let current='programs';let entries;try{entries=JSON.parse(localStorage.getItem('vivah-public-data'))||seed}catch(e){entries=seed}const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(n);const save=()=>localStorage.setItem('vivah-public-data',JSON.stringify(entries));
-function renderNav(){nav.innerHTML=Object.entries(sections).map(([k,v])=>`<button data-key="${k}" class="${k===current?'active':''}"><b>${v.icon}</b><span>${v.label}</span></button>`).join('');nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{current=b.dataset.key;render()})}
-function render(){renderNav();heading.textContent=sections[current].label;hint.textContent=sections[current].hint;const isProgramme=current==='programs';ui.addButton.textContent=isProgramme?'+ Add Programme':'+ Add new';modalLabel.textContent=isProgramme?'NEW PROGRAMME':'NEW '+sections[current].label.toUpperCase();ui.modalHeading.textContent=isProgramme?'Add Programme':'Add wedding detail';ui.titleLabel.textContent=isProgramme?'Programme name':'Name';ui.detailLabel.textContent=isProgramme?'Date, time, venue & notes':'Details';title.placeholder=isProgramme?'Example: Haldi Ceremony':'Enter name';detail.placeholder=isProgramme?'Enter date, time, venue and notes':'Date, place, guests or notes';search.placeholder=isProgramme?'Search programmes...':'Search...';ui.amountField.hidden=isProgramme;ui.formMeta.classList.toggle('single',isProgramme);ui.saveButton.textContent=isProgramme?'Save Programme':'Save detail';const q=search.value.toLowerCase();const list=entries.filter(e=>e.section===current&&(e.title+' '+e.detail).toLowerCase().includes(q));cards.innerHTML=list.length?list.map(e=>`<article class="item"><div class="itemIcon">${sections[e.section].icon}</div><div><h3>${safe(e.title)}</h3><p>${safe(e.detail||'No details added')}</p><span class="status">${safe(e.status)}</span></div>${e.amount?`<strong class="amount">${money(e.amount)}</strong>`:''}<button class="delete" data-id="${e.id}" aria-label="Delete ${safe(e.title)}">×</button></article>`).join(''):`<div class="empty">No items found. Add your first ${sections[current].label.toLowerCase()} item.</div>`;cards.querySelectorAll('.delete').forEach(b=>b.onclick=()=>{entries=entries.filter(e=>e.id!==b.dataset.id);save();render()});const total=entries.filter(e=>['budget','catering','tent'].includes(e.section)).reduce((s,e)=>s+Number(e.amount||0),0);budget.textContent=money(total);guests.textContent=entries.filter(e=>e.section==='guests').reduce((s,e)=>s+(Number((e.detail.match(/\d+/)||['0'])[0])),0)}
-function safe(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}ui.addButton.onclick=()=>{if(current==='programs')amount.value='';ui.modalWrap.classList.add('open');title.focus()};ui.closeButton.onclick=()=>ui.modalWrap.classList.remove('open');ui.modalWrap.onclick=e=>{if(e.target===ui.modalWrap)ui.modalWrap.classList.remove('open')};search.oninput=render;form.onsubmit=e=>{e.preventDefault();entries.unshift({id:String(Date.now()),section:current,title:title.value.trim(),detail:detail.value.trim(),amount:current==='programs'?0:Number(amount.value)||0,status:status.value});save();form.reset();ui.modalWrap.classList.remove('open');render()};render();
-const plannerApp=document.getElementById('plannerApp');const ganeshWelcome=document.getElementById('ganeshWelcome');const enterPlanner=document.getElementById('enterPlanner');plannerApp.inert=true;plannerApp.setAttribute('aria-hidden','true');enterPlanner.focus({preventScroll:true});enterPlanner.addEventListener('click',()=>{ganeshWelcome.classList.add('is-hidden');ganeshWelcome.setAttribute('aria-hidden','true');plannerApp.inert=false;plannerApp.removeAttribute('aria-hidden');document.body.classList.remove('welcome-open');document.querySelector('.nav button')?.focus({preventScroll:true})});
+const sections={
+  programs:{label:'Programmes',icon:'✦',hint:'Ceremonies and schedule'},
+  guests:{label:'Guest List',icon:'♙',hint:'Invitations and RSVP'},
+  catering:{label:'Catering',icon:'♨',hint:'Menu, plates and vendor'},
+  tent:{label:'Tent & Decor',icon:'⌂',hint:'Tent, lighting and decoration'},
+  gifts:{label:'Gifting',icon:'♢',hint:'Gifts received and given'},
+  budget:{label:'Budget',icon:'₹',hint:'Costs and payments'},
+  other:{label:'Other Details',icon:'•',hint:'Uncategorised wedding details'}
+};
+const entryNames={programs:'Programme',guests:'Guest',catering:'Catering Detail',tent:'Tent & Decor Detail',gifts:'Gift',budget:'Budget Item',other:'Other Detail'};
+const STORAGE_KEY='vivah-wedding-planner:data:v2';
+const LEGACY_KEY='vivah-public-data';
+const DATA_VERSION=2;
+const seed=[['programs','Mehndi & Sangeet','18 Nov • 6:00 PM • Home lawn',0,'Confirmed'],['programs','Wedding Ceremony','20 Nov • 7:30 PM • Shyam Palace',0,'Confirmed'],['guests','Sharma Family','5 guests • Bride side',0,'Accepted'],['guests','Gupta Family','4 guests • Groom side',0,'Pending'],['catering','Royal Caterers','450 plates • Pure vegetarian',315000,'Advance paid'],['tent','Shree Tent House','Main tent, stage, lights & seating',180000,'Booked'],['gifts','Silver dinner set','From Sharma family',12000,'Received'],['budget','Venue booking','Shyam Palace • Balance ₹1,00,000',250000,'Part paid']].map(function(x,i){return{id:String(i+1),section:x[0],title:x[1],detail:x[2],amount:x[3],status:x[4]};});
+const el={
+  nav:document.getElementById('nav'),heading:document.getElementById('heading'),hint:document.getElementById('hint'),search:document.getElementById('search'),cards:document.getElementById('cards'),addButton:document.getElementById('add'),
+  partner1Name:document.getElementById('partner1Name'),partner2Name:document.getElementById('partner2Name'),weddingMeta:document.getElementById('weddingMeta'),clientMeta:document.getElementById('clientMeta'),weddingNotesMeta:document.getElementById('weddingNotesMeta'),weddingSelect:document.getElementById('weddingSelect'),weddingCount:document.getElementById('weddingCount'),newWedding:document.getElementById('newWedding'),editWedding:document.getElementById('editWedding'),
+  budget:document.getElementById('budget'),guests:document.getElementById('guests'),progressCount:document.getElementById('progressCount'),progressTrack:document.getElementById('progressTrack'),progressBar:document.getElementById('progressBar'),
+  entryModal:document.getElementById('modal'),entryForm:document.getElementById('form'),entryClose:document.getElementById('close'),modalLabel:document.getElementById('modalLabel'),modalHeading:document.getElementById('modalHeading'),titleLabel:document.getElementById('titleLabel'),detailLabel:document.getElementById('detailLabel'),titleInput:document.getElementById('title'),detailInput:document.getElementById('detail'),formMeta:document.getElementById('formMeta'),amountField:document.getElementById('amountField'),amountInput:document.getElementById('amount'),statusInput:document.getElementById('status'),saveButton:document.getElementById('saveButton'),
+  weddingModal:document.getElementById('weddingModal'),weddingForm:document.getElementById('weddingForm'),weddingClose:document.getElementById('weddingClose'),weddingModalLabel:document.getElementById('weddingModalLabel'),weddingModalHeading:document.getElementById('weddingModalHeading'),weddingPartner1:document.getElementById('weddingPartner1'),weddingPartner2:document.getElementById('weddingPartner2'),weddingDate:document.getElementById('weddingDate'),weddingVenue:document.getElementById('weddingVenue'),weddingClient:document.getElementById('weddingClient'),weddingNotes:document.getElementById('weddingNotes'),deleteWedding:document.getElementById('deleteWedding'),saveWedding:document.getElementById('saveWedding'),
+  toast:document.getElementById('toast'),plannerApp:document.getElementById('plannerApp'),ganeshWelcome:document.getElementById('ganeshWelcome'),enterPlanner:document.getElementById('enterPlanner')
+};
+let currentSection='programs';
+let editingEntryId=null;
+let editingEntryWeddingId=null;
+let editingEntrySection=null;
+let editingWeddingId=null;
+let lastEntryFocus=null;
+let lastWeddingFocus=null;
+let toastTimer=null;
+let initialStorageWarning='';
+
+function uid(prefix){
+  const randomId=globalThis.crypto&&typeof globalThis.crypto.randomUUID==='function'?globalThis.crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2);
+  return prefix+'-'+randomId;
+}
+function safe(value){
+  const node=document.createElement('div');
+  node.textContent=String(value==null?'':value);
+  return node.innerHTML;
+}
+function safeAttr(value){
+  return safe(value).replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+function normalizeEntry(raw){
+  raw=raw&&typeof raw==='object'?raw:{};
+  const now=new Date().toISOString();
+  const section=Object.prototype.hasOwnProperty.call(sections,raw.section)?raw.section:'other';
+  const numericAmount=Number(raw.amount);
+  return{id:String(raw.id||uid('e')),section:section,title:String(raw.title||'Untitled'),detail:String(raw.detail||''),amount:Number.isFinite(numericAmount)?Math.max(0,numericAmount):0,status:String(raw.status||'Pending'),createdAt:String(raw.createdAt||now),updatedAt:String(raw.updatedAt||now)};
+}
+function makeWedding(values,entries){
+  values=values&&typeof values==='object'?values:{};
+  const now=new Date().toISOString();
+  return{id:String(values.id||uid('w')),clientName:String(values.clientName||''),partner1:String(values.partner1||'Partner 1'),partner2:String(values.partner2||'Partner 2'),weddingDate:String(values.weddingDate||''),venue:String(values.venue||''),notes:String(values.notes||''),createdAt:String(values.createdAt||now),updatedAt:String(values.updatedAt||now),entries:(Array.isArray(entries)?entries:[]).map(normalizeEntry)};
+}
+function normalizeWedding(raw){
+  raw=raw&&typeof raw==='object'?raw:{};
+  return makeWedding({id:raw.id,clientName:raw.clientName,partner1:raw.partner1||raw.partnerOne,partner2:raw.partner2||raw.partnerTwo,weddingDate:raw.weddingDate||raw.date,venue:raw.venue,notes:raw.notes,createdAt:raw.createdAt,updatedAt:raw.updatedAt},Array.isArray(raw.entries)?raw.entries:[]);
+}
+function normalizeDatabase(raw){
+  raw=raw&&typeof raw==='object'?raw:{};
+  let weddings=Array.isArray(raw.weddings)?raw.weddings.map(normalizeWedding):[];
+  if(!weddings.length)weddings=[makeWedding({partner1:'Aarav',partner2:'Ananya',weddingDate:'2026-11-20',venue:'Shyam Palace'},seed)];
+  const weddingIds=new Set();
+  weddings.forEach(function(wedding){
+    if(weddingIds.has(wedding.id))wedding.id=uid('w');
+    weddingIds.add(wedding.id);
+    const entryIds=new Set();
+    wedding.entries.forEach(function(entry){
+      if(entryIds.has(entry.id))entry.id=uid('e');
+      entryIds.add(entry.id);
+    });
+  });
+  const activeId=weddings.some(function(w){return w.id===raw.activeWeddingId;})?raw.activeWeddingId:weddings[0].id;
+  const revision=Number.isFinite(Number(raw.revision))?Math.max(0,Number(raw.revision)):0;
+  return{version:DATA_VERSION,revision:revision,activeWeddingId:activeId,weddings:weddings,updatedAt:String(raw.updatedAt||new Date().toISOString())};
+}
+function loadDatabase(){
+  try{
+    const savedRaw=localStorage.getItem(STORAGE_KEY);
+    if(savedRaw!==null){
+      try{
+        const saved=JSON.parse(savedRaw);
+        if(saved&&saved.version===DATA_VERSION&&Array.isArray(saved.weddings)&&saved.weddings.length)return normalizeDatabase(saved);
+      }catch(error){}
+      try{localStorage.setItem(STORAGE_KEY+':recovery:'+Date.now(),savedRaw);}catch(error){}
+      initialStorageWarning='Older or damaged saved data was backed up before recovery.';
+    }
+  }catch(error){initialStorageWarning='Saved data could not be read on this device.';}
+  let legacyEntries=seed;
+  try{
+    const legacyRaw=localStorage.getItem(LEGACY_KEY);
+    if(legacyRaw!==null){
+      const parsed=JSON.parse(legacyRaw);
+      if(Array.isArray(parsed))legacyEntries=parsed;
+    }
+  }catch(error){}
+  const firstWedding=makeWedding({partner1:'Aarav',partner2:'Ananya',weddingDate:'2026-11-20',venue:'Shyam Palace'},legacyEntries);
+  return{version:DATA_VERSION,revision:0,activeWeddingId:firstWedding.id,weddings:[firstWedding],updatedAt:new Date().toISOString()};
+}
+function persistSilently(data){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(data));return true;}catch(error){return false;}
+}
+function announce(message){
+  clearTimeout(toastTimer);
+  el.toast.textContent=message;
+  toastTimer=setTimeout(function(){el.toast.textContent='';},2800);
+}
+function commit(mutator){
+  try{
+    const latestRaw=localStorage.getItem(STORAGE_KEY);
+    if(latestRaw){
+      const latest=JSON.parse(latestRaw);
+      if(!latest||latest.version!==DATA_VERSION)throw new Error('Unsupported saved data');
+      const latestRevision=Number(latest.revision)||0;
+      if(latestRevision!==(Number(db.revision)||0)){
+        db=normalizeDatabase(latest);
+        render();
+        announce('Data changed in another tab. Review it and try again.');
+        return false;
+      }
+    }
+    const next=JSON.parse(JSON.stringify(db));
+    mutator(next);
+    next.version=DATA_VERSION;
+    next.revision=(Number(db.revision)||0)+1;
+    next.updatedAt=new Date().toISOString();
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(next));
+    db=next;
+    return true;
+  }catch(error){
+    announce('Could not save changes on this device.');
+    return false;
+  }
+}
+function activeWedding(){
+  return db.weddings.find(function(w){return w.id===db.activeWeddingId;})||db.weddings[0];
+}
+function formatDate(value){
+  if(!value)return'Wedding date not set';
+  const parts=String(value).split('-').map(Number);
+  if(parts.length!==3||!parts[0]||!parts[1]||!parts[2])return String(value);
+  return new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'long',year:'numeric'}).format(new Date(parts[0],parts[1]-1,parts[2]));
+}
+const money=function(n){return new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(Number(n)||0);};
+
+function renderWeddingPicker(){
+  const wedding=activeWedding();
+  el.weddingSelect.replaceChildren();
+  db.weddings.forEach(function(item){
+    const option=document.createElement('option');
+    option.value=item.id;
+    option.textContent=item.partner1+' & '+item.partner2+' — '+formatDate(item.weddingDate);
+    el.weddingSelect.appendChild(option);
+  });
+  el.weddingSelect.value=wedding.id;
+  el.weddingCount.textContent=db.weddings.length+' wedding'+(db.weddings.length===1?'':'s');
+}
+function renderWeddingHeader(){
+  const wedding=activeWedding();
+  el.partner1Name.textContent=wedding.partner1;
+  el.partner2Name.textContent=wedding.partner2;
+  el.weddingMeta.textContent=[formatDate(wedding.weddingDate),wedding.venue].filter(Boolean).join(' • ');
+  el.clientMeta.textContent=wedding.clientName?'Client / user: '+wedding.clientName:'';
+  el.clientMeta.hidden=!wedding.clientName;
+  el.weddingNotesMeta.textContent=wedding.notes?'Notes: '+wedding.notes:'';
+  el.weddingNotesMeta.hidden=!wedding.notes;
+}
+function renderNav(){
+  el.nav.innerHTML=Object.entries(sections).map(function(pair){
+    const key=pair[0],value=pair[1];
+    return'<button type="button" data-key="'+key+'" class="'+(key===currentSection?'active':'')+'"'+(key===currentSection?' aria-current="page"':'')+'><b>'+value.icon+'</b><span>'+value.label+'</span></button>';
+  }).join('');
+  el.nav.querySelectorAll('button').forEach(function(button){
+    button.addEventListener('click',function(){closeEntryModal(false);closeWeddingModal(false);currentSection=button.dataset.key;el.search.value='';render();});
+  });
+}
+function renderStats(entries){
+  const total=entries.filter(function(item){return['budget','catering','tent'].includes(item.section);}).reduce(function(sum,item){return sum+Number(item.amount||0);},0);
+  const guestCount=entries.filter(function(item){return item.section==='guests';}).reduce(function(sum,item){const match=String(item.detail||'').match(/\d+/);return sum+Number(match?match[0]:0);},0);
+  const completedStatuses=['confirmed','booked','paid','received','accepted'];
+  const completed=entries.filter(function(item){return completedStatuses.includes(String(item.status).toLowerCase());}).length;
+  const percent=entries.length?Math.round(completed/entries.length*100):0;
+  el.budget.textContent=money(total);
+  el.guests.textContent=String(guestCount);
+  el.progressCount.textContent=completed+' / '+entries.length;
+  el.progressBar.style.width=percent+'%';
+  el.progressTrack.setAttribute('aria-valuenow',String(percent));
+}
+function renderEntries(entries){
+  const query=el.search.value.trim().toLowerCase();
+  const list=entries.filter(function(item){return item.section===currentSection&&(String(item.title)+' '+String(item.detail)).toLowerCase().includes(query);});
+  if(!list.length){
+    el.cards.innerHTML='<div class="empty">No items found. Add your first '+sections[currentSection].label.toLowerCase()+' item.</div>';
+    return;
+  }
+  el.cards.innerHTML=list.map(function(item){
+    const amountHtml=Number(item.amount)>0?'<strong class="amount">'+money(item.amount)+'</strong>':'';
+    return'<article class="item"><div class="itemIcon">'+sections[item.section].icon+'</div><div><h3>'+safe(item.title)+'</h3><p>'+safe(item.detail||'No details added')+'</p><span class="status">'+safe(item.status)+'</span></div>'+amountHtml+'<div class="itemActions"><button class="itemAction itemEdit" type="button" data-edit-id="'+safeAttr(item.id)+'" aria-label="Edit '+safeAttr(item.title)+'">Edit</button><button class="itemAction itemDelete" type="button" data-delete-id="'+safeAttr(item.id)+'" aria-label="Delete '+safeAttr(item.title)+'">Delete</button></div></article>';
+  }).join('');
+  el.cards.querySelectorAll('[data-edit-id]').forEach(function(button){button.addEventListener('click',function(){openEntryModal(button.dataset.editId);});});
+  el.cards.querySelectorAll('[data-delete-id]').forEach(function(button){button.addEventListener('click',function(){deleteEntry(button.dataset.deleteId);});});
+}
+function render(){
+  const wedding=activeWedding();
+  const entries=wedding.entries;
+  renderWeddingPicker();
+  renderWeddingHeader();
+  renderNav();
+  el.heading.textContent=sections[currentSection].label;
+  el.hint.textContent=sections[currentSection].hint;
+  el.addButton.textContent='+ Add '+entryNames[currentSection];
+  el.search.placeholder='Search '+sections[currentSection].label.toLowerCase()+'...';
+  renderEntries(entries);
+  renderStats(entries);
+}
+function ensureStatusOption(value){
+  if(!Array.from(el.statusInput.options).some(function(option){return option.value===value;})){
+    const option=document.createElement('option');
+    option.value=value;
+    option.textContent=value;
+    el.statusInput.appendChild(option);
+  }
+}
+function updateModalIsolation(){
+  const modalOpen=el.entryModal.classList.contains('open')||el.weddingModal.classList.contains('open');
+  const welcomeOpen=!el.ganeshWelcome.classList.contains('is-hidden');
+  document.body.classList.toggle('modal-open',modalOpen);
+  el.plannerApp.inert=modalOpen||welcomeOpen;
+  if(modalOpen||welcomeOpen)el.plannerApp.setAttribute('aria-hidden','true');
+  else el.plannerApp.removeAttribute('aria-hidden');
+}
+function trapModalFocus(event,modal){
+  if(event.key!=='Tab')return;
+  const focusable=Array.from(modal.querySelectorAll('button:not([hidden]),input:not([hidden]),textarea:not([hidden]),select:not([hidden])')).filter(function(node){return!node.disabled&&!node.closest('[hidden]');});
+  if(!focusable.length)return;
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
+  else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
+}
+function openEntryModal(entryId){
+  closeWeddingModal(false);
+  lastEntryFocus=document.activeElement;
+  const wedding=activeWedding();
+  const entry=entryId?wedding.entries.find(function(item){return item.id===entryId;}):null;
+  editingEntryId=entry?entry.id:null;
+  editingEntryWeddingId=wedding.id;
+  editingEntrySection=entry?entry.section:currentSection;
+  el.entryForm.reset();
+  const name=entryNames[editingEntrySection];
+  const isEditing=Boolean(entry);
+  el.modalLabel.textContent=(isEditing?'EDIT ':'NEW ')+name.toUpperCase();
+  el.modalHeading.textContent=(isEditing?'Edit ':'Add ')+name;
+  el.titleLabel.textContent=editingEntrySection==='programs'?'Programme name':'Name';
+  el.detailLabel.textContent=editingEntrySection==='programs'?'Date, time, venue & notes':'Details';
+  el.titleInput.placeholder=editingEntrySection==='programs'?'Example: Haldi Ceremony':'Enter name';
+  el.detailInput.placeholder=editingEntrySection==='programs'?'Enter date, time, venue and notes':'Date, place, guests or notes';
+  el.amountField.hidden=editingEntrySection==='programs';
+  el.formMeta.classList.toggle('single',editingEntrySection==='programs');
+  el.saveButton.textContent=(isEditing?'Update ':'Save ')+name;
+  if(entry){
+    el.titleInput.value=entry.title;
+    el.detailInput.value=entry.detail;
+    el.amountInput.value=entry.amount?String(entry.amount):'';
+    ensureStatusOption(entry.status);
+    el.statusInput.value=entry.status;
+  }else{
+    el.statusInput.value='Pending';
+  }
+  el.entryModal.classList.add('open');
+  updateModalIsolation();
+  el.titleInput.focus();
+}
+function closeEntryModal(restoreFocus){
+  el.entryModal.classList.remove('open');
+  el.entryForm.reset();
+  editingEntryId=null;
+  editingEntryWeddingId=null;
+  editingEntrySection=null;
+  updateModalIsolation();
+  if(restoreFocus!==false&&lastEntryFocus&&lastEntryFocus.isConnected)lastEntryFocus.focus({preventScroll:true});
+}
+function deleteEntry(entryId){
+  const item=activeWedding().entries.find(function(entry){return entry.id===entryId;});
+  if(!item||!window.confirm('Delete "'+item.title+'"?'))return;
+  if(commit(function(next){
+    const wedding=next.weddings.find(function(entry){return entry.id===next.activeWeddingId;});
+    if(!wedding)throw new Error('Wedding not found');
+    const previousLength=wedding.entries.length;
+    wedding.entries=wedding.entries.filter(function(entry){return entry.id!==entryId;});
+    if(wedding.entries.length===previousLength)throw new Error('Item not found');
+    wedding.updatedAt=new Date().toISOString();
+  })){
+    render();
+    el.addButton.focus({preventScroll:true});
+    announce('Item deleted.');
+  }
+}
+function openWeddingModal(weddingId){
+  closeEntryModal(false);
+  lastWeddingFocus=document.activeElement;
+  const wedding=weddingId?db.weddings.find(function(item){return item.id===weddingId;}):null;
+  editingWeddingId=wedding?wedding.id:null;
+  el.weddingForm.reset();
+  el.weddingModalLabel.textContent=wedding?'EDIT WEDDING PROFILE':'NEW WEDDING PROFILE';
+  el.weddingModalHeading.textContent=wedding?'Edit Wedding':'Add Wedding';
+  el.saveWedding.textContent=wedding?'Save Wedding Changes':'Create Wedding';
+  el.deleteWedding.hidden=!wedding||db.weddings.length<=1;
+  if(wedding){
+    el.weddingPartner1.value=wedding.partner1;
+    el.weddingPartner2.value=wedding.partner2;
+    el.weddingDate.value=wedding.weddingDate;
+    el.weddingVenue.value=wedding.venue;
+    el.weddingClient.value=wedding.clientName;
+    el.weddingNotes.value=wedding.notes;
+  }
+  el.weddingModal.classList.add('open');
+  updateModalIsolation();
+  el.weddingPartner1.focus();
+}
+function closeWeddingModal(restoreFocus){
+  el.weddingModal.classList.remove('open');
+  el.weddingForm.reset();
+  editingWeddingId=null;
+  updateModalIsolation();
+  if(restoreFocus!==false&&lastWeddingFocus&&lastWeddingFocus.isConnected)lastWeddingFocus.focus({preventScroll:true});
+}
+function deleteWeddingProfile(){
+  if(!editingWeddingId||db.weddings.length<=1)return;
+  const wedding=db.weddings.find(function(item){return item.id===editingWeddingId;});
+  if(!wedding||!window.confirm('Delete the wedding for '+wedding.partner1+' & '+wedding.partner2+' and all '+wedding.entries.length+' saved items? This cannot be undone.'))return;
+  const deletedId=editingWeddingId;
+  if(commit(function(next){
+    next.weddings=next.weddings.filter(function(item){return item.id!==deletedId;});
+    if(next.activeWeddingId===deletedId)next.activeWeddingId=next.weddings[0].id;
+  })){
+    currentSection='programs';
+    el.search.value='';
+    closeWeddingModal(false);
+    render();
+    el.weddingSelect.focus({preventScroll:true});
+    announce('Wedding profile deleted.');
+  }
+}
+
+let db=loadDatabase();
+const initialPersisted=persistSilently(db);
+
+el.addButton.addEventListener('click',function(){openEntryModal(null);});
+el.entryClose.addEventListener('click',function(){closeEntryModal();});
+el.entryForm.addEventListener('submit',function(event){
+  event.preventDefault();
+  const wasEditing=Boolean(editingEntryId);
+  const entryId=editingEntryId;
+  const targetWeddingId=editingEntryWeddingId;
+  const targetSection=editingEntrySection||currentSection;
+  const values={title:el.titleInput.value.trim(),detail:el.detailInput.value.trim(),amount:targetSection==='programs'?0:Number(el.amountInput.value)||0,status:el.statusInput.value};
+  if(commit(function(next){
+    const wedding=next.weddings.find(function(item){return item.id===targetWeddingId;});
+    if(!wedding)throw new Error('Wedding not found');
+    const now=new Date().toISOString();
+    if(entryId){
+      const index=wedding.entries.findIndex(function(item){return item.id===entryId;});
+      if(index<0)throw new Error('Item not found');
+      wedding.entries[index]=Object.assign({},wedding.entries[index],values,{updatedAt:now});
+    }else{
+      wedding.entries.unshift(Object.assign({id:uid('e'),section:targetSection,createdAt:now,updatedAt:now},values));
+    }
+    wedding.updatedAt=now;
+  })){
+    closeEntryModal(false);
+    render();
+    const focusTarget=entryId?Array.from(el.cards.querySelectorAll('[data-edit-id]')).find(function(button){return button.dataset.editId===entryId;}):el.addButton;
+    if(focusTarget)focusTarget.focus({preventScroll:true});
+    announce(wasEditing?'Item updated.':'Item added.');
+  }
+});
+el.newWedding.addEventListener('click',function(){openWeddingModal(null);});
+el.editWedding.addEventListener('click',function(){openWeddingModal(activeWedding().id);});
+el.weddingClose.addEventListener('click',function(){closeWeddingModal();});
+el.deleteWedding.addEventListener('click',deleteWeddingProfile);
+el.weddingForm.addEventListener('submit',function(event){
+  event.preventDefault();
+  const wasEditing=Boolean(editingWeddingId);
+  const weddingId=editingWeddingId;
+  const values={partner1:el.weddingPartner1.value.trim(),partner2:el.weddingPartner2.value.trim(),weddingDate:el.weddingDate.value,venue:el.weddingVenue.value.trim(),clientName:el.weddingClient.value.trim(),notes:el.weddingNotes.value.trim()};
+  const newWedding=wasEditing?null:makeWedding(values,[]);
+  if(commit(function(next){
+    const now=new Date().toISOString();
+    if(weddingId){
+      const index=next.weddings.findIndex(function(item){return item.id===weddingId;});
+      if(index<0)throw new Error('Wedding not found');
+      next.weddings[index]=Object.assign({},next.weddings[index],values,{updatedAt:now});
+    }else{
+      next.weddings.push(newWedding);
+      next.activeWeddingId=newWedding.id;
+    }
+  })){
+    currentSection='programs';
+    el.search.value='';
+    closeWeddingModal(false);
+    render();
+    el.editWedding.focus({preventScroll:true});
+    announce(wasEditing?'Wedding details updated.':'New wedding created.');
+  }
+});
+el.weddingSelect.addEventListener('change',function(){
+  const nextId=el.weddingSelect.value;
+  closeEntryModal(false);
+  closeWeddingModal(false);
+  if(commit(function(next){
+    if(!next.weddings.some(function(item){return item.id===nextId;}))throw new Error('Wedding not found');
+    next.activeWeddingId=nextId;
+  })){
+    currentSection='programs';
+    editingEntryId=null;
+    editingEntryWeddingId=null;
+    editingEntrySection=null;
+    el.search.value='';
+    render();
+    el.weddingSelect.focus({preventScroll:true});
+    announce('Wedding switched.');
+  }
+});
+el.search.addEventListener('input',function(){renderEntries(activeWedding().entries);});
+document.addEventListener('keydown',function(event){
+  const openModal=el.weddingModal.classList.contains('open')?el.weddingModal:(el.entryModal.classList.contains('open')?el.entryModal:null);
+  if(openModal&&event.key==='Tab'){trapModalFocus(event,openModal);return;}
+  if(event.key==='Escape'&&openModal){
+    if(openModal===el.weddingModal)closeWeddingModal();
+    else closeEntryModal();
+  }
+});
+window.addEventListener('storage',function(event){
+  if(event.key!==STORAGE_KEY)return;
+  if(!event.newValue){
+    db=normalizeDatabase({});
+    currentSection='programs';
+    el.search.value='';
+    closeEntryModal(false);
+    closeWeddingModal(false);
+    render();
+    announce('Wedding data was cleared in another tab.');
+    return;
+  }
+  try{
+    db=normalizeDatabase(JSON.parse(event.newValue));
+    currentSection='programs';
+    editingEntryId=null;
+    editingEntryWeddingId=null;
+    editingEntrySection=null;
+    editingWeddingId=null;
+    el.search.value='';
+    el.entryModal.classList.remove('open');
+    el.weddingModal.classList.remove('open');
+    updateModalIsolation();
+    render();
+    announce('Wedding data updated in another tab.');
+  }catch(error){}
+});
+
+render();
+updateModalIsolation();
+if(!initialPersisted)announce('Changes cannot be saved in this browser.');
+else if(initialStorageWarning)announce(initialStorageWarning);
+el.enterPlanner.focus({preventScroll:true});
+el.enterPlanner.addEventListener('click',function(){
+  el.ganeshWelcome.classList.add('is-hidden');
+  el.ganeshWelcome.setAttribute('aria-hidden','true');
+  document.body.classList.remove('welcome-open');
+  updateModalIsolation();
+  const firstNav=el.nav.querySelector('button');
+  if(firstNav)firstNav.focus({preventScroll:true});
+});
 </script></body></html>
